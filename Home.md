@@ -1,5 +1,4 @@
 Welcome to the TranslocationMod wiki!
 
-Recipe:
-
+The translocation block may be crafted like so:
 ![Crafting Recipe](https://i.imgur.com/QwuJKe1.png)
